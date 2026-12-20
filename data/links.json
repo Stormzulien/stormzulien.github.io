@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Twitter",
+    "content": "https://twitter.com/stormzulien",
+    "icon": "twitter.svg"
+  },
+  {
+    "name": "YouTube",
+    "content": "https://www.youtube.com/@stormzulien",
+    "icon": "youtube_logo.svg"
+  },
+  {
+    "name": "Strawpage",
+    "content": "https://stormzulien.straw.page",
+    "icon": "straw_page.png"
+  },
+  {
+    "name": "Tumblr",
+    "content": "https://stormzulien.tumblr.com",
+    "icon": "tumblr_light.svg"
+  },
+  {
+    "name": "Discord",
+    "action": "copy",
+    "content": "stormzulien",
+    "icon": "discord_light.svg"
+  },
+  {
+    "name": "Test",
+    "visible": false
+  }
+]
