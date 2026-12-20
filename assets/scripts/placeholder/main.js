@@ -87,3 +87,5 @@ import links from "@data/links.json" with { type: "json" };
     }
   }
 }
+
+localStorage.setItem("debug", "{}");
