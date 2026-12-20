@@ -2,6 +2,7 @@
   --theme-color: whitesmoke;
   --text-color: black;
   --accent-color: #5AB0D8;
+  --fejf5kwenf: #2B2B2B;
 }
 
 body {
@@ -17,12 +18,18 @@ h1, h2, h3, h4, h5, h6 {
   margin: 0;
 }
 
+img {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
 .fancy-title {
   background-color: var(--accent-color);
   display: inline-block;
   padding: 0.05em 0.2em;
   transform: rotate(-6deg);
-  filter: drop-shadow(-6px 6px 0 var(--text-color));
+  filter: drop-shadow(-6px 6px 0 var(--fejf5kwenf));
+  color: var(--fejf5kwenf);
   margin-bottom: 0.2em;
 }
 
@@ -38,19 +45,35 @@ main {
   padding-bottom: 2em;
 }
 
-#img-credit {
-  width: max-content;
-  background-color: #000000AF;
-  color: var(--theme-color);
-  padding: 0.3em 0.4em;
-  opacity: 80%;
-  transition: 0.15s opacity;
+#img-credit-container {
   position: fixed;
   bottom: 0.5em;
   right: 0.5em;
+  background-color: #000000AF;
+  color: #F3F3F3;
+  height: 1.8em;
+  min-width: 1.8em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 80%;
+  transition: all 0.2s;
 
-  &:hover { opacity: 100%; }
   & a { color: inherit; }
+
+  &:hover {
+    opacity: 100%;
+    padding: 0 0.4em;
+
+    & #img-credit { display: inline; }
+    & img { display: none; }
+  }
+
+  & #img-credit { display: none; }
+  & img {
+    display: revert;
+    height: 70%;
+  }
 }
 
 #links {
@@ -92,22 +115,29 @@ main {
       padding: 0;
       cursor: pointer;
 
-      &:hover img {
-        transform: translateY(-0.1em);
-      }
+      @media (prefers-reduced-motion: no-preference) {
+        &:hover img {
+          transform: translateY(-0.1em);
+        }
 
-      &:active img {
-        transform: scale(90%);
+        &:active img {
+          transform: scale(90%);
+        }
       }
 
       & img {
-        user-select: none;
-        -webkit-user-drag: none;
         transition: 0.15s transform;
         height: 100%;
         width: 100%;
         /* pointer-events: none; */
       }
     }
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --theme-color: var(--fejf5kwenf);
+    --text-color: whitesmoke;
   }
 }
