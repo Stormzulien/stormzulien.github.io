@@ -5,6 +5,10 @@
   --fejf5kwenf: #2B2B2B;
 }
 
+html, body {
+  height: 100%;
+}
+
 body {
   display: flex;
   flex-direction: column;
