@@ -61,7 +61,7 @@ main {
 
   & a { color: inherit; }
 
-  &:hover {
+  &:hover, &:focus-within {
     opacity: 100%;
     padding: 0 0.4em;
 
@@ -98,7 +98,7 @@ main {
       right: -0.1em;
       pointer-events: none;
       background-image: url("/assets/media/social_icons/copy_icon.svg");
-      background-repeat: none;
+      background-repeat: no-repeat;
       background-position: center;
       filter: drop-shadow(1px 1px 4px #00000040);
     }
@@ -116,7 +116,7 @@ main {
       cursor: pointer;
 
       @media (prefers-reduced-motion: no-preference) {
-        &:hover img {
+        &:hover img, &:focus-within img {
           transform: translateY(-0.1em);
         }
 

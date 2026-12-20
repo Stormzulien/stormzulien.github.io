@@ -47,5 +47,9 @@
       "text": "Surreal Entertainment",
       "source": "https://www.youtube.com/watch?v=MDvWh37c3cE"
     }
+  },
+  {
+    "file": "background%20image.png",
+    "credit": { "isOwn": true }
   }
 ]
